@@ -6,7 +6,7 @@
 [![Pygame](https://img.shields.io/badge/Pygame-2.x-green?style=flat-square)](https://www.pygame.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-**Can you beat an Alpha-Beta AI that evaluates 100,000+ board states per move?**
+**Can you beat an Alpha-Beta AI that evaluates thousands of board states per move?**
 
 **🔍 Tic-Tac-Toe with a real AI — Minimax, Alpha-Beta pruning, live position eval, and two difficulty modes ⚡**
 
@@ -39,7 +39,7 @@
 
 ## How the AI Works
 
-> **6,000+ states evaluated** | **Optimal play guaranteed** | **Zero-loss strategy**
+> **Optimal play guaranteed** | **Zero-loss strategy** | **Instant response**
 
 On **Hard** difficulty, the AI runs Alpha-Beta pruning with:
 
