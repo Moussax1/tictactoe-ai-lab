@@ -105,6 +105,6 @@ MIT
 
 **Try it** → `python tic_tac_toe.py`
 
-📖 [Documentation](#how-the-ai-works) · 💬 [Open an issue](https://github.com/anomalyco/opencode/issues) · ⭐ **Star us on GitHub**
+📖 [Documentation](#how-the-ai-works) · 💬 [Open an issue](https://github.com/Moussax1/tictactoe-ai-lab/issues) · ⭐ **Star us on GitHub**
 
 </div>
